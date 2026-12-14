@@ -1,0 +1,34 @@
+@font-face { font-family:"Cormorant Garamond"; src:url("fonts/CormorantGaramond-Variable.ttf") format("truetype"); font-weight:300 700; font-style:normal; font-display:swap; }
+@font-face { font-family:"Cormorant Garamond"; src:url("fonts/CormorantGaramond-Italic-Variable.ttf") format("truetype"); font-weight:300 700; font-style:italic; font-display:swap; }
+:root { --bg:#1d1c1a; --ink:#f1ebdd; --muted:#a79f8d; --line:#3a362f; --gold:#c9a96a; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif; font-size:21px; line-height:1.55; }
+.wrap { max-width:980px; margin:0 auto; padding:0 28px; }
+header { padding:96px 0 64px; text-align:center; }
+.label, .num { color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:.72rem; margin:0 0 22px; }
+h1 { font-weight:500; font-size:clamp(2.6rem,6vw,3.8rem); line-height:1.1; margin:0; }
+.role { font-style:italic; color:var(--muted); font-size:1.35rem; margin:8px 0 0; }
+.rule { width:120px; height:2px; background:var(--gold); border:0; margin:44px auto; }
+.bio { max-width:640px; margin:0 auto; font-size:1.2rem; }
+.bio p { margin:0 0 14px; }
+.collection-head { text-align:center; padding:56px 0 24px; border-top:1px solid var(--line); }
+.collection-title { font-weight:500; font-size:2rem; margin:0; }
+.collection-note { font-style:italic; color:var(--muted); margin:4px 0 0; }
+nav { margin-top:24px; font-style:italic; line-height:2; }
+nav a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); margin:0 10px; white-space:nowrap; }
+nav a:hover { border-color:var(--gold); }
+.poem { display:grid; grid-template-columns:340px 1fr; gap:56px; align-items:center; padding:64px 0; border-top:1px solid var(--line); }
+.poem:nth-of-type(even) { grid-template-columns:1fr 340px; }
+.poem:nth-of-type(even) video { order:2; }
+video { width:100%; aspect-ratio:9/16; border-radius:14px; background:#000; display:block; box-shadow:0 20px 50px rgba(0,0,0,.45); }
+h3 { font-weight:500; font-size:2.3rem; line-height:1.15; margin:0; }
+.sub { font-style:italic; color:var(--muted); font-size:1.3rem; margin:6px 0 0; }
+.meta { color:var(--muted); font-style:italic; margin:18px 0 22px; }
+.desc { margin:0; }
+footer { border-top:1px solid var(--line); padding:48px 0 80px; text-align:center; color:var(--muted); font-style:italic; }
+@media (max-width:800px) {
+  .poem, .poem:nth-of-type(even) { grid-template-columns:1fr; gap:28px; padding:56px 0; }
+  .poem:nth-of-type(even) video { order:0; }
+  video { max-width:340px; margin:0 auto; }
+}
