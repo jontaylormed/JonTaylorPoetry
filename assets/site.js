@@ -99,9 +99,18 @@
   // Artist statement
   var st = S.statement, stSec = document.getElementById('about');
   if (st && stSec) {
-    stSec.appendChild(el('h2', null, st.title || 'About'));
-    (st.paragraphs || []).forEach(function (t) { stSec.appendChild(el('p', null, t)); });
-    if (st.thanks) stSec.appendChild(el('p', 'thanks', st.thanks));
+    if (st.photo) {
+      stSec.classList.add('has-photo');
+      var fig = el('figure', 'portrait'), pi = el('img');
+      pi.src = st.photo.src; pi.alt = st.photo.alt || S.artist.name; pi.loading = 'lazy';
+      pi.width = 800; pi.height = 1160;
+      fig.appendChild(pi); stSec.appendChild(fig);
+    }
+    var stBody = el('div', 'statement-body');
+    stBody.appendChild(el('h2', null, st.title || 'About'));
+    (st.paragraphs || []).forEach(function (t) { stBody.appendChild(el('p', null, t)); });
+    if (st.thanks) stBody.appendChild(el('p', 'thanks', st.thanks));
+    stSec.appendChild(stBody);
     var ab = el('a', null, 'About'); ab.href = '#about'; barNav.appendChild(ab);
   } else if (stSec) { stSec.remove(); }
 
