@@ -96,6 +96,15 @@
     main.appendChild(sec);
   });
 
+  // Artist statement
+  var st = S.statement, stSec = document.getElementById('about');
+  if (st && stSec) {
+    stSec.appendChild(el('h2', null, st.title || 'About'));
+    (st.paragraphs || []).forEach(function (t) { stSec.appendChild(el('p', null, t)); });
+    if (st.thanks) stSec.appendChild(el('p', 'thanks', st.thanks));
+    var ab = el('a', null, 'About'); ab.href = '#about'; barNav.appendChild(ab);
+  } else if (stSec) { stSec.remove(); }
+
   // Deep links: #<poem-slug> opens the player, #<collection-id> scrolls.
   var h = location.hash.slice(1);
   if (h && byId[h]) { document.getElementById(h).scrollIntoView(); openPoem(h, false); }

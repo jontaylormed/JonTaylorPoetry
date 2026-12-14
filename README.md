@@ -4,7 +4,7 @@ Animated poems written and performed by Jon Taylor. This is a static site for Gi
 
 ## Layout
 - `index.html`: the page. It reads everything from `poems.js`.
-- `poems.js`: all the content: the artist bio, the collections, and one entry per poem.
+- `poems.js`: all the content: the artist bio, the "Why poetry" statement (`statement`), the collections, and one entry per poem.
 - `poems/<slug>/video.mp4` and `poster.jpg`: each poem's files.
 - `assets/`: the stylesheet, script, and fonts (Cormorant Garamond and Inter, both SIL Open Font License).
 

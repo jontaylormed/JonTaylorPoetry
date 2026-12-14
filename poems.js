@@ -9,6 +9,16 @@ window.SITE = {
       "I write and perform every poem. AI and vibe coding let me explore animation, and comment on AI creativity along the way."
     ]
   },
+  "statement": {
+    "title": "Why poetry",
+    "paragraphs": [
+      "Poetry is bigger than any one project for me. I am dyslexic, and that has always limited how I communicate, especially in writing. From an early age I have yearned to express my thoughts fully and deeply, and the words kept getting in the way.",
+      "Poetry was the first tool that let me do it. It gave me a way to capture deep, ephemeral thoughts that are hard to hold on to any other way.",
+      "Talking with AI has been fascinating for the same reason. It can take my jumbled words and find the syntax and meaning inside them. That has confirmed something for me: I have been thinking interesting thoughts all along. Their meaning was never on the surface. It lives in the metaphors and the structure hidden under the grammar, the spelling and the odd phrasing.",
+      "AI does not write my poetry. What it gives me is a way to explore each metaphor through visual representation. I would love to explore those metaphors with human artists, too, when the budget, the timing and the project align."
+    ],
+    "thanks": "Thank you for stopping by this page, and for spending a few minutes with these poems."
+  },
   "collections": [
     {
       "id": "faculty-showcase-2026",
