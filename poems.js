@@ -14,6 +14,10 @@ window.SITE = {
       "id": "faculty-showcase-2026",
       "title": "Faculty Showcase",
       "note": "December 2026",
+      "description": [
+        "These four poems were made for the Staff & Faculty Arts Show at the independent school where I teach. The show is back by popular demand for January 2027, and it gathers work of every kind from the people who teach and work there: paintings, photographs, sculpture, books, fiber arts, poems and video.",
+        "The idea is simple. We share the many creative voices in our community, learn a little more about each other, and show students that the adults around them make things too. The work hangs in the school lobby through February. Because these poems need to be heard as well as seen, they are shown on a screen with headphones, and this page collects them for anyone who wants to watch them at home."
+      ],
       "poems": [
         "somewhere-in-the-infinite-line-of-digits",
         "executive-tears",

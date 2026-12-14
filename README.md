@@ -16,7 +16,7 @@ A light "gallery wall": warm paper background, each poem framed like a print wit
 2. Save a 720x1280 still as `poster.jpg`.
 3. Put both in a new folder, `poems/<slug>/`. A slug is lowercase with hyphens, such as `poems/my-new-poem/`.
 4. In `poems.js`, copy an existing entry in `"poems"` and change its fields. Leave `music` as `""` if there is no music.
-5. Add the slug to a collection's `"poems"` list, or add a new collection with its own `id`, `title`, `note` and `poems`.
+5. Add the slug to a collection's `"poems"` list, or add a new collection with its own `id`, `title`, `note` and `poems`. A collection can also have a `description`: a list of paragraphs shown under its heading.
 
 ## Publish
 A GitHub Actions workflow (`.github/workflows/static.yml`) deploys the site to GitHub Pages on every push to `main`.

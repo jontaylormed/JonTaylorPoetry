@@ -59,6 +59,11 @@
     head.appendChild(el('h2', null, c.title));
     head.appendChild(el('span', 'count', (c.note ? c.note + ' · ' : '') + c.poems.length + (c.poems.length === 1 ? ' poem' : ' poems')));
     sec.appendChild(head);
+    if (c.description) {
+      var cd = el('div', 'coll-desc');
+      [].concat(c.description).forEach(function (t) { cd.appendChild(el('p', null, t)); });
+      sec.appendChild(cd);
+    }
     var a = el('a', null, c.title); a.href = '#' + c.id; barNav.appendChild(a);
 
     var grid = el('div', 'grid');

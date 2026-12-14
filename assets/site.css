@@ -27,6 +27,9 @@ h1 { font-weight:400; font-size:clamp(3.4rem,8vw,7rem); line-height:.95; margin:
 .coll-head { display:flex; justify-content:space-between; align-items:baseline; gap:24px; border-top:1px solid var(--ink); padding:18px 0 56px; }
 .coll-head h2 { font-weight:500; font-size:2rem; margin:0; }
 .coll-head .count { font-size:12px; font-weight:500; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); white-space:nowrap; }
+.coll-desc { max-width:720px; margin:-24px 0 64px; font-size:1.15rem; }
+.coll-desc p { margin:0 0 14px; }
+.coll-desc p:first-child::first-letter { font-size:3.1em; float:left; line-height:.85; padding:6px 10px 0 0; }
 .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:44px; }
 .poem { scroll-margin-top:90px; }
 
@@ -80,5 +83,6 @@ dialog::backdrop { background:rgba(20,18,15,.82); }
   .grid { grid-template-columns:1fr; gap:64px; }
   .frame, .label { max-width:330px; margin-left:auto; margin-right:auto; }
   .coll-head { flex-direction:column; gap:6px; padding-bottom:40px; }
+  .coll-desc { margin:-12px 0 48px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .frame { transition:none; } }
