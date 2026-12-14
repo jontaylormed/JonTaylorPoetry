@@ -13,7 +13,8 @@ window.SITE = {
     "title": "Why poetry",
     "photo": {
       "src": "assets/img/jon-taylor.jpg",
-      "alt": "Jon Taylor, in a dark green cap and navy shirt with yellow sunglasses hooked on the collar, sitting in a mossy forest."
+      "alt": "Jon Taylor, in a dark green cap and navy shirt with yellow sunglasses hooked on the collar, sitting in a mossy forest.",
+      "caption": "April 2024, Vashon, WA"
     },
     "paragraphs": [
       "Poetry is bigger than any one project for me. I am dyslexic, and that has always limited how I communicate, especially in writing. From an early age I have yearned to express my thoughts fully and deeply, and the words kept getting in the way.",

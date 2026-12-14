@@ -73,6 +73,7 @@ dialog::backdrop { background:rgba(20,18,15,.82); }
 .statement.has-photo h2 { border-top:0; }
 .portrait { margin:48px 0 0; padding:14px; background:var(--mat); border:1px solid var(--edge); box-shadow:0 1px 0 #fff inset,0 18px 30px -18px rgba(40,30,10,.35); position:sticky; top:96px; }
 .portrait img { display:block; width:100%; height:auto; aspect-ratio:800/1160; object-fit:cover; }
+.portrait figcaption { font-family:Inter,system-ui,sans-serif; font-size:12px; letter-spacing:.06em; color:var(--muted); margin-top:12px; text-align:center; }
 .statement .thanks { font-style:italic; color:var(--muted); margin-top:36px; font-size:1.3rem; }
 
 /* footer */

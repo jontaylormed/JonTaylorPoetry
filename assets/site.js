@@ -104,7 +104,9 @@
       var fig = el('figure', 'portrait'), pi = el('img');
       pi.src = st.photo.src; pi.alt = st.photo.alt || S.artist.name; pi.loading = 'lazy';
       pi.width = 800; pi.height = 1160;
-      fig.appendChild(pi); stSec.appendChild(fig);
+      fig.appendChild(pi);
+      if (st.photo.caption) fig.appendChild(el('figcaption', null, st.photo.caption));
+      stSec.appendChild(fig);
     }
     var stBody = el('div', 'statement-body');
     stBody.appendChild(el('h2', null, st.title || 'About'));
