@@ -51,7 +51,7 @@ window.SITE = {
       "music": "“I Need to Get Out” by Eight Bits",
       "video": "poems/somewhere-in-the-infinite-line-of-digits/video.mp4",
       "poster": "poems/somewhere-in-the-infinite-line-of-digits/poster.jpg",
-      "description": "Numbers queue up to the horizon, each one a small character with its own hat, coffee and quirks. The poem asks where meaning begins inside a pile of data. Its answer is that the spark comes from the interactions: a seven and a two sharing pumpkin lattes, a three that suddenly glows. Playful, bright, children’s-book animation sets a light tone against a serious question about data and soul. The voice-over carries the humor, and the closing line, “the things that souls take into calculation,” turns the joke into a thought worth keeping."
+      "description": "Is a soul something you have, or something that happens between things? I lean toward the second. Somewhere in an endless line of numbers, most of what you find is copies of copies… and then a pair of 4s falls in love, as long as the 5 keeps his hands to himself. That small discrepancy is the whole poem. Data stays data until two digits get too close and something heats up. I chose the most ordinary scene I could find, pumpkin lattes before a holiday TV special, on purpose. (Later the same moment comes back as an ex-con sipping bean soup. Yes, that is Martha Stewart with a soy latte, told the other way around.) If a soul can show up there, it can show up anywhere. Maybe the infinite line already holds every moment that was, is and will be. Still, when the math is done, something is left over. Who was the remainder that left this mess?"
     },
     {
       "slug": "executive-tears",
@@ -62,7 +62,7 @@ window.SITE = {
       "music": "“Heros Hand 2” by August Wilhelmsson",
       "video": "poems/executive-tears/video.mp4",
       "poster": "poems/executive-tears/poster.jpg",
-      "description": "A lone white pawn faces a phalanx of black chess pieces, and a single blue tear runs down the face of a towering king. The poem speaks in the voice of the expendable, who asks the powerful for “a decent tear in your eye” and nothing more: no big shows, no false empathy, no empty words. Restrained grayscale animation lets the shadows do the storytelling. They stretch and fracture across a pale field, so the distance between those who decide and those who are sacrificed becomes something you can see. The voice-over, performed by the poet, keeps the delivery dry and unsentimental over August Wilhelmsson’s score, which makes the ask land harder."
+      "description": "What do we owe the people we sacrifice? Not a parade, not a speech, not a show of grief for the cameras. The pawn in this poem asks for less than that, and somehow more: a decent tear in the eye of the one who makes the call. I keep coming back to the chessboard. Every player knows the pawn will be traded away. It is the cheapest piece on the board, yet the game only works because the pawns go first. Is the king’s tear for the pawn, or for himself? Either reading holds, and I am not sure the pawn cares which. Honest sympathy costs almost nothing, and it is rarely paid. So the pawn prays for it anyway… one blue tear on a stone face."
     },
     {
       "slug": "manifesting-my-child",
@@ -73,7 +73,7 @@ window.SITE = {
       "music": "“Can’t Pretend (Instrumental)” by Cezar",
       "video": "poems/manifesting-my-child/video.mp4",
       "poster": "poems/manifesting-my-child/poster.jpg",
-      "description": "A crowd in colorful hoodies fills a dark city street under glowing windows. The poem is a call to a collective that has stopped believing change is possible. It names the fatalism, the strongmen, the technological dystopia and the easy money, and it ends on healing: “give everyone back their voice.” The animation uses flat, poster-like shapes, hand-lettered banners, and lighting that moves from night-street gloom to a warm sunburst at the finish. The voice-over is direct and communal, speaking as one of the crowd rather than above it."
+      "description": "What if democracy isn’t dead? What if it is just out on a long-overdue smoke break, checking its watch? The child in the title is mine, and it is yours too: the wisest inner child in each of us, the part that still believes a better everything has to be imagined before it can be built. Frederick Douglass warned that people struggle to rise above what is expected of them. So what happens when we expect more of ourselves? Not hope as a slogan, and not fear sold as realism, but a choice. Despair is a choice too, and that is the uncomfortable part. The crowd in hoodies is a family, a species, a planet deciding to stand up together and not sit down until the arc bends back into a seat for everyone. Change like that is practice, not one march. Still, the street is full, and the windows are lit."
     },
     {
       "slug": "fingerprints-on-the-glass-frame",
@@ -84,7 +84,7 @@ window.SITE = {
       "music": "",
       "video": "poems/fingerprints-on-the-glass-frame/video.mp4",
       "poster": "poems/fingerprints-on-the-glass-frame/poster.jpg",
-      "description": "A framed pane of glass holds a single fingerprint. From there the poem moves through a quiet office, a copier, a calendar page and a wooden mannequin holding a painting. It argues that what makes art human is its flaws and wrinkles, not its perfection, and it imagines machines that are “about to get” more creative. In the end the human trace still shows: the grease of hands on the frame, the folded corner of a manuscript, a stone set slightly out of place. The soft, muted 3D rooms and long empty hallways hold the question of what AI will build and what “every breathing consciousness” will still feel. The voice-over is calm and reflective, in the manner of a museum guide."
+      "description": "What is the one thing a machine can’t copy? Run a manuscript through the copier and every word comes out perfect, and that is the problem. The poem walks through an office and a workshop looking for what is missing: the odd rough chisel mark, the folded corner of a page, the grease of human hands on a picture frame, a thumbprint pressed into the clay. The builders of the great cathedrals would set a tile or a stone out of place to show that the world is not about perfection. AI is coming, and it will build more of our reality. I don’t think that is the end of us. Maybe it is a mirror. The more perfect the copies get, the easier it is to find us… in the fingerprints left on the glass frame."
     }
   ]
 };
